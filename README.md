@@ -21,7 +21,7 @@ No backend, trabalho com **Node.js**, incluindo design de APIs, autenticação e
 
 Estou acostumado a trabalhar em ambientes ágeis com **Scrum**, usando **GitFlow**, integrações de API e testes unitários, sempre em colaboração com equipes multidisciplinares.
 
-🌐 Conheça meu trabalho em **[jpcs.dev](https://jpcs.dev)** · 📫 Me encontre no [LinkedIn](https://www.linkedin.com/in/joaopaulocsouza)
+ 📫 Me encontre no [LinkedIn](https://www.linkedin.com/in/joaopaulocsouza)
 
 ## 💼 Experiência
 
